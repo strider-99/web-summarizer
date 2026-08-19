@@ -1,0 +1,14 @@
+# Arquivos de ambiente e secretos
+.env
+pass.yml
+*.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+ENV/
+.idea/
+.vscode/
+.DS_Store
