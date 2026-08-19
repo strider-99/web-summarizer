@@ -10,7 +10,7 @@ Este projeto extrai o texto de uma página web e gera um resumo conciso usando a
 - Configuração flexível via argumentos de linha de comando.
 - Segurança: chave da API carregada de variável de ambiente, nunca exposta no código.
 
-## 🧠 Motores de Sumarização
+## Motores de Sumarização
 
 O projeto suporta dois motores:
 
